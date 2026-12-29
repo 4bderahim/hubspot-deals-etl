@@ -1,0 +1,51 @@
+{
+    "success": true,
+    "data": {
+        "scanId": "hubspot-deals-final-001",
+        "organizationId": "org-greentree-01",
+        "type": "deals",
+        "status": "completed",
+        "startTime": "2026-12-29T16:20:18.332139+00:00",
+        "endTime": "2026-12-29T16:20:20.808451+00:00",
+        "lastHeartbeat": "2026-12-29T16:20:20.277864+00:00",
+        "recordsExtracted": 5,
+        "errorMessage": null,
+        "config": {
+            "auth": "[REDACTED]",
+            "filters": {},
+            "type": [
+                "deals"
+            ]
+        },
+        "metadata": {
+            "pipeline_name": "hubspot_deals_extraction",
+            "destination": "postgres",
+            "dataset_name": "hubspot_users_org_greentree_01",
+            "source_type": "hubspot_deals",
+            "extraction_summary": {
+                "total_records": 5
+            },
+            "completed_at": "2026-12-29T16:20:20.795534+00:00"
+        },
+        "duration": 2.476312,
+        "checkpointInfo": {
+            "latestCheckpoint": {
+                "id": 1,
+                "job_id": "hubspot-deals-final-001",
+                "createdAt": "2026-12-29T16:20:20.266289+00:00",
+                "phase": "hubspot_deals",
+                "recordsProcessed": 5,
+                "totalEstimated": null,
+                "cursor": null,
+                "pageNumber": 1,
+                "batchSize": 100,
+                "lastProcessedId": "558043357394",
+                "lastProcessedTimestamp": null,
+                "checkpoint_data": {},
+                "progress_percentage": null
+            },
+            "progress": null,
+            "lastCheckpointAt": "2026-12-29T16:20:20.266289+00:00"
+        }
+    }
+}

@@ -1,0 +1,4 @@
+.dlt/
+.env
+*.pyc
+__pycache__/
